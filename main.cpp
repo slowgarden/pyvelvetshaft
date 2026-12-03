@@ -60,9 +60,31 @@ void integer_power() {
     (void)power;
 }
 
+void fibonacci_sum() {
+    int f0 = 0, f1 = 1;
+    int acc = 0;
+    for (int i = 0; i < 10; ++i) {
+        acc += f0;
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)acc;
+}
+
+void swap_values() {
+    int a = 5, b = 11;
+    int tmp = a;
+    a = b;
+    b = tmp;
+    (void)a;
+    (void)b;
+}
+
 extern "C" int lunar_beacon();
-extern "C" void quiet_thorn();
-extern "C" void quiet_meadow();
+extern "C" void subtle_crescent();
+extern "C" void serene_signal();
+extern "C" void lunar_harbor();
 
 int main() {
     sum_evens();
@@ -73,7 +95,10 @@ int main() {
     average_values();
     alternate_sum();
     integer_power();
-    quiet_thorn();
-    quiet_meadow();
+    fibonacci_sum();
+    swap_values();
+    subtle_crescent();
+    serene_signal();
+    lunar_harbor();
     return lunar_beacon();
 }
