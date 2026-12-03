@@ -31,16 +31,36 @@ void sum_pair() {
     (void)total;
 }
 
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
+void average_values() {
+    int values[3] = {12, 18, 24};
+    int total = values[0] + values[1] + values[2];
+    int average = total / 3;
+    (void)average;
+}
+
 extern "C" int lunar_beacon();
-extern void mellow_quartz();
-extern void placid_hollow();
+extern "C" void cobalt_quartz();
+extern "C" void radiant_marble();
+extern "C" void silver_crescent();
+extern "C" void swift_grove();
 
 int main() {
     sum_evens();
     is_prime();
     digit_count();
     sum_pair();
-    mellow_quartz();
-    placid_hollow();
+    balanced_sum();
+    average_values();
+    cobalt_quartz();
+    radiant_marble();
+    silver_crescent();
+    swift_grove();
     return lunar_beacon();
 }
